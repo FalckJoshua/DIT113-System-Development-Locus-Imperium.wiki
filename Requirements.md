@@ -1,4 +1,4 @@
-Requirements
+To build our product you need the following objects:
  WIO Terminal
  
  Actuator:
