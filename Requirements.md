@@ -1,5 +1,8 @@
 To build our product you need the following objects:
- WIO Terminal
+ 
+
+
+WIO Terminal
  
  Actuator:
           Grove - Buzzer
