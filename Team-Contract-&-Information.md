@@ -1,5 +1,3 @@
-# Group 6
-
 ## Who we are :earth_africa:
 
 - William Andersson :flag_se:
