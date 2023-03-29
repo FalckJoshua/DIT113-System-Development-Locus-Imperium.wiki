@@ -1,26 +1,21 @@
-To build our product you need the following objects:
- 
+The System shall provide the data provided from the sensors
+The System shall alert when settings in the app is fulfilled
+The System shall provide the amount of people inside the room
 
 
-WIO Terminal
- 
- Actuator:
-          
-     Grove - Buzzer
-
- LED:
-     
-
-     Grove - Multi Color Flash LED
-     Grove - LED Bar v2.0
 
 
- Sensors:
-       
 
-     Grove - Ultrasonic Ranger
-     Grove - Temperature & Humidity Sensor
 
-   
+
+
+
+
+
+
+
+
+
+
 
 
