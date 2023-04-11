@@ -25,6 +25,10 @@
 
 - The system shall give an alert if the acceptable level of humidity is exceeded.
 
+- The system shall allow the user to set an acceptable level of loudness.
+
+- The system shall give an alert if the acceptable level of loudness is exceeded.
+
 - The system shall give an alert if it loses connection.
 
 # Constraints 
