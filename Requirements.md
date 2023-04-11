@@ -17,15 +17,15 @@
 
 - The system shall display the current temperature in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/4
 
-- The system shall display the humidity in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/12
+- The system shall display the humidity in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/12 https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/18
 
-- The system shall allow the user to set a maximum of people in the room
+- The system shall allow the user to set a maximum of people in the room https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/14
 
-- The system shall give an alert if the maximum of people is exceeded
+- The system shall give an alert if the maximum of people is exceeded https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/16 https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/17
 
 - The system shall allow the user to set an acceptable range of temperatures https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/13
 
-- The system shall give an alert if the temperature is above the acceptable
+- The system shall give an alert if the temperature is above the acceptable https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/19
 
 - The system shall allow the user to set an acceptable level of humidity 
 
