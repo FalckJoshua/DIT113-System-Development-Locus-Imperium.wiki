@@ -23,7 +23,7 @@
 
 - The system shall give an alert if the maximum of people is exceeded
 
-- The system shall allow the user to set an acceptable temperature
+- The system shall allow the user to set an acceptable range of temperatures 
 
 - The system shall give an alert if the temperature is above the acceptable
 
