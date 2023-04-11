@@ -5,9 +5,9 @@
 </div>
 
 # Functional Requirements
-- The system shall count the number of people in the room.
+- The system shall count the number of people in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/1
 
-- The system shall measure the temperature in the room.
+- The system shall measure the temperature in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/3
 
 - The system shall measure the humidity level in the room.
 
@@ -15,7 +15,7 @@
 
 - The system shall display the current amount of people in the room.
 
-- The system shall display the current temperature in the room.
+- The system shall display the current temperature in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/4
 
 - The system shall display the humidity in the room.
 
@@ -33,9 +33,9 @@
 
 - The system shall allow the user to set an acceptable level of loudness.
 
-- The system shall give an alert if the acceptable level of loudness is exceeded.
+- The system shall give an alert if the acceptable level of loudness is exceeded. 
 
-- The system shall give an alert if it loses connection.
+- The system shall give an alert if it loses connection. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/2
 
 # Constraints 
 - The system will have the WIO terminal communicate with an application through a broker.
