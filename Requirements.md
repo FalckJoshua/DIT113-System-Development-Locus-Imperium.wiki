@@ -9,33 +9,33 @@
 
 - The system shall measure the temperature in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/3
 
-- The system shall measure the humidity level in the room.
+- The system shall measure the humidity level in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/6
 
-- The system shall measure the decibel level in the room.
+- The system shall measure the decibel level in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/11
 
-- The system shall display the current amount of people in the room.
+- The system shall display the current amount of people in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/8 https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/9
 
 - The system shall display the current temperature in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/4
 
-- The system shall display the humidity in the room.
+- The system shall display the humidity in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/12
 
 - The system shall allow the user to set a maximum of people in the room
 
 - The system shall give an alert if the maximum of people is exceeded
 
-- The system shall allow the user to set an acceptable range of temperatures 
+- The system shall allow the user to set an acceptable range of temperatures https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/13
 
 - The system shall give an alert if the temperature is above the acceptable
 
 - The system shall allow the user to set an acceptable level of humidity 
 
-- The system shall give an alert if the acceptable level of humidity is exceeded.
+- The system shall give an alert if the acceptable level of humidity is exceeded. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/7
 
-- The system shall allow the user to set an acceptable level of loudness.
+- The system shall allow the user to set an acceptable level of loudness. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/15
 
-- The system shall give an alert if the acceptable level of loudness is exceeded. 
+- The system shall give an alert if the acceptable level of loudness is exceeded. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/5
 
-- The system shall give an alert if it loses connection. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/2
+- The system shall give an alert if it loses connection. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/2 https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/10
 
 # Constraints 
 - The system will have the WIO terminal communicate with an application through a broker.
