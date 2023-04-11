@@ -3,8 +3,6 @@
 
 - The system shall measure the temperature in the room.
 
-- The system shall measure the carbon dioxide level in the room. (?)
-
 - The system shall measure the humidity level in the room.
 
 - The system shall measure the decibel level in the room.
