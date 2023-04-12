@@ -1,6 +1,6 @@
 <div align = center>
 
-### This wiki-page consists of the full list of requirements for the system.
+### This wiki-page consists of the full list of requirements for the system and their respective issues.
 
 </div>
 
