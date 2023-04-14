@@ -10,6 +10,9 @@ For meassuring other conditions we will use **temperature**, **humidity**, and *
 sensors to measure the respective parameters.
 All of this will be controlled by a **mobile app** that will be connected
 to the device and the information will be displayed in both systems.
+<details><summary>MQTT diagram</summary>
+![image](uploads/ba538a2fb4d7cc6fd70e7cabf6fc8872/image.png)
+</details>
 
 You can find more details about our idea in the [project presentation video](https://drive.google.com/file/d/1Pbf4bzjwEkn8IahF9TAhGNku1HNMAWEZ/view?usp=sharing)!
 
