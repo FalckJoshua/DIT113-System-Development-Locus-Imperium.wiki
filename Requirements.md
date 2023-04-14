@@ -52,17 +52,4 @@
 
 # User Stories
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- As a user, I want to be able to manually increase or decrease the amount of people allowed in the room, so that I can adjust it in case of faulty detections.
