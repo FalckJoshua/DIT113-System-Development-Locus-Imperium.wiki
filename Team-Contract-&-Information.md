@@ -33,3 +33,7 @@
   - :point_right_tone1: We will be open and honest with our thoughts surrounding the project. :hear_no_evil: 
   - :point_right_tone1: If any disagreements were to occur, we will get all members involved to avoid the escalation of the problem, and have a discussion trying to resolve the matter. 🦻 
   - :point_right_tone1: If the severity of a certain conflict is too large to handle within the project group, a consultation with the TA and/or Francisco will be seeked. :crossed_swords:️
+
+## GitLab Agreements
+- We have decided among ourselves not to commit straight to the main branch for better traceability. Instead, we will create issues for every task and their respective branch. 🌿
+- We will use labels to indicate which task is "TO-DO", "In Progress" or "Done". 🎯
