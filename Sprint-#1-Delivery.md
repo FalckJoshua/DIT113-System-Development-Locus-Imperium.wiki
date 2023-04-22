@@ -29,3 +29,4 @@ When it comes to **GitLab, we stumbled upon minor issues**, as there are many sm
    - Understanding how to apply MQTT using Mosquitto, allowing multiple devices to communicate with each other.
 
 ## Video demo
+You can find a small demo of our system [here](https://drive.google.com/file/d/1BkIuNJJYTvvr9qVtQczaWwr4G41qpYjH/view?usp=sharing).
