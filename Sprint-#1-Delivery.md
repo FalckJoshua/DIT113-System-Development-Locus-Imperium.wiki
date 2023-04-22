@@ -9,15 +9,15 @@
 ## Challenges and Lessons learned
 
 ## Learning outcomes
-Working in an Agile manner
-- The importance of and how to use Git Workflow/ Version Control
-- The basics of Continuous Integration (CI/CD) and how it can be used to prevent issues in the code.
-- The basics of C++ needed to use the API and libraries
-- 
-- Integrating software with hardware on a system running on multiple platforms, e.g. the device and a laptop or a mobile phone (Connecting the device using a microcontroller with sensors, actuators and hardware and making it communicate with other devices)
-- Learning Android Studio
-- Learning MQTT understanding and how to apply it using mosquitto
-- Reading the documentation
+1. Working in an agile manner
+   - The importance of and how to use Git Workflow/ Version Control.
+   - A grasp of the basics of Continuous Integration (CI/CD) and how it can be used to prevent issues in the code.
 
+2. The basics of C++ needed to use the API and libraries
+
+3. Integrating software and hardware on a system running on multiple platforms
+   - Connecting the device using a microcontroller with sensors and hardware.
+   - Learning to use Android Studio.
+   - Understanding how to apply MQTT using mosquitto, allowing the device to communicate with other devices.
 
 ## Video demo
