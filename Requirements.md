@@ -10,7 +10,7 @@ Note: for each user story there is also a similar srs requirement. However, the 
 
 - As a user, I want to have a system that counts the number of people in the room, so that I don't have to do it manually. #1 
 
-- As a user, I want to receive an alert if the device loses connection to the WiFi, so that I can reconnect it. #2 
+- As a user, I want to receive an alert if the device loses connection to the WiFi, so that I can reconnect it. #2 #10
 
 - As a user, I want to be able to see the temperature in the room, so that it does not get to warm. #3 #4 
 
@@ -21,8 +21,6 @@ Note: for each user story there is also a similar srs requirement. However, the 
 - As a user, I want to be alerted if the humidity exceeds the set limit, so that I know when to start the dehumidifier. #7 
 
 - As a user, I want to be able to see how many people are in the room, so that I can follow the regulations. #8 #9 
-
-- As a user, I want to be alerted when I am disconnected, so that I can decide to reconnect. #10 
 
 - As a user, I want to be able to see how loud it is in the room, so that it does not get to loud. #11 #33
 
