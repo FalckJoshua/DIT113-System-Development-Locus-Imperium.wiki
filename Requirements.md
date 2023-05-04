@@ -38,6 +38,10 @@ Note: for each user story there is also a similar srs requirement. However, the 
 
 - As a user, I want to be able to manually increase or decrease the amount of people allowed in the room, so that I can adjust it in case of faulty detections. #21 
 
+- As a user, I want to be able to change the broker IP address within the app, so that it can adapt in case the broker uses a different one. #47 
+
+- As a user, I want the Terminal to have a GUI that displays important information so that I can easily see the state of the room at any point. #50
+
 # Functional Requirements
 - The system shall count the number of people in the room. https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/1
 
