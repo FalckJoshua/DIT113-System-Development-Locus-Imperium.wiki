@@ -9,9 +9,14 @@ In large this includes, but not limited to:
 - Designing and implementing a proper GUI for the WIO terminal.
 - Implementing the already designed GUI for the Android app.
 
-## Scope 
+## Scope
+
+#### The list of the issues we worked on and fully completed during Sprint 2 can be found [here.](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/?sort=created_date&state=all&label_name%5B%5D=Done&label_name%5B%5D=Sprint%202&first_page_size=20)
 
 #### Additional requirements that we have started working on include the following:
+
+#51
+
 
 ## Challenges and Lessons learned
 
