@@ -11,11 +11,14 @@ In large this includes, but not limited to:
 
 ## Scope
 
-#### The list of the issues we worked on and fully completed during Sprint 2 can be found [here.](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/?sort=created_date&state=all&label_name%5B%5D=Sprint%202&or%5Blabel_name%5D%5B%5D=Discarded&or%5Blabel_name%5D%5B%5D=Done&first_page_size=20)
+For Sprint 2 we have achieved all of our planned milestones mentioned in the planning part.
+<br>That includes but is not limited to: 
+- Setting up CI.
+- Being able to set maximum values.
+- GUI for both WIO and app.
 
-#### Additional requirements that we have started working on include the following:
-
-#51
+The list of the issues we worked on and fully completed during Sprint 2 can be found [here.](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/?sort=created_date&state=all&label_name%5B%5D=Sprint%202&or%5Blabel_name%5D%5B%5D=Discarded&or%5Blabel_name%5D%5B%5D=Done&first_page_size=20)
+<br>Additional requirements that we have started working on include the following: #51
 
 
 ## Challenges and Lessons learned
