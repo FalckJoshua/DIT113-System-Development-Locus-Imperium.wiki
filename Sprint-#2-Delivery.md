@@ -26,4 +26,4 @@ The list of the issues we worked on and fully completed during Sprint 2 can be f
 ## Learning outcomes
 
 ## Video demo
-[Sprint 2 demo](https://drive.google.com/file/d/106q2wCo1bgJCUxmyhSUrSJGrVwYfabsP/view?usp=sharing)
+[Sprint 2 demo](https://drive.google.com/file/d/12Da_POwyouuIdHqi-c1N9egGhs3VoLAr/view?usp=sharing)
