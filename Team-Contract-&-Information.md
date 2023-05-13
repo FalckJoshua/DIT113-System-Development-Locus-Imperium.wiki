@@ -36,4 +36,4 @@
 
 ## GitLab Agreements
 - We have decided among ourselves not to commit straight to the main branch for better traceability. Instead, we will create issues for every task and their respective branch. 🌿
-- We will use labels to indicate which task is "TO-DO", "In Progress" or "Done". 🎯
+- We will use labels to indicate what part of the project each issue is related to, i.e which Sprint, WIO or App or both, etc.
