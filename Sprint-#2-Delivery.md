@@ -1,6 +1,6 @@
 ## Planning
 
-The initial plan for Sprint 2 is to work on all issues labelled ~"Sprint 2"
+The initial plan for Sprint 2 is to work on all issues labelled ~"Sprint 2".
 
 In large this includes, but not limited to:
 
@@ -17,7 +17,7 @@ For Sprint 2 we have achieved all of our planned milestones mentioned in the pla
 - Being able to set maximum values.
 - GUI for both WIO and app.
 
-The list of the issues we worked on and fully completed during Sprint 2 can be found [here.](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/issues/?sort=created_date&state=all&label_name%5B%5D=Sprint%202&or%5Blabel_name%5D%5B%5D=Discarded&or%5Blabel_name%5D%5B%5D=Done&first_page_size=20)
+The list of the issues we worked on and fully completed during Sprint 2 can be found [here.](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/milestones/2)
 <br>Additional requirements that we have started working on include the following: #51
 
 
