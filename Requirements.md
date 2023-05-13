@@ -83,10 +83,6 @@ Note: for each user story there is also a similar srs requirement. However, the 
 
 - The system should be done before the 24th of May 2023.
 
-# Non-Functional Requirements
-
-- The graphical user interface should be easy to navigate for 90% of users; it should have a clear color scheme, readable text, etc.
-
 # Domain Assumptions
 
 - We assume that the system will be placed in a room with accessible Wi-Fi connection.
