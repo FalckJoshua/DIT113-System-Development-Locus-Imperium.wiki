@@ -19,6 +19,7 @@ You can find more details about our idea in the [project presentation video](htt
 
 * [Group Information](Team-Contract-&-Information)
 * [Requirements](requirements)
+* [User Manual](user-manual)
 
 
 ## Sprints 
