@@ -11,9 +11,12 @@ sensors to measure the respective parameters.
 All of this will be controlled by a **mobile app** that will be connected
 to the device and the information will be displayed in both systems.
 <details><summary>MQTT diagram</summary>
-![image](uploads/0da15076fc0464282796ca24d3c1a5f3/image.png)
+![image](uploads/61da7e5c056fff8cc0e921c439c1df4d/Locus_Imperium__2_.png)
 </details>
 
+<details><summary>Sequence diagram</summary>
+![image](uploads/5989580a1a0c8fc493b5faa103ada30b/ass_3_12.jpg)
+</details>
 
 You can find more details about our idea in the [project presentation video](https://drive.google.com/file/d/1Pbf4bzjwEkn8IahF9TAhGNku1HNMAWEZ/view?usp=sharing)!
 
