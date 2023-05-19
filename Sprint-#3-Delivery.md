@@ -8,6 +8,7 @@ In large this includes, but is not limited to:
 - Refining the pipeline to be faster and adding more tests to cover as much of the code as possible.
 - Revisiting any or all parts of the Android app codebase to ensure it is in pristine condition before the project end.
 - Tidying up any final remarks that we discover on the WIO terminal side of things. Since we have implemented the main functionality that we initially desired, no new major features will be added.
+- Making sure all documentation is up to date (readme, wiki, etc) and creating needed or helpful diagrams.
 
 ## Scope
 
