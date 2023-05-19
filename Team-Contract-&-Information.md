@@ -37,3 +37,4 @@
 ## GitLab Agreements
 - We have decided among ourselves not to commit straight to the main branch for better traceability. Instead, we will create issues for every task and their respective branch. 🌿
 - We will use labels to indicate what part of the project each issue is related to, i.e which Sprint, WIO or App or both, etc.
+- Each commit should reference which issue it is contributing to and the topic should briefly explain what it does. If more text is necessary, it should be further explained in the commit description.
