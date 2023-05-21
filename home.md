@@ -25,8 +25,6 @@ You can find more details about our idea in this [project presentation video](ht
 ## Wiki contents
 * [Group Information](Team-Contract-&-Information)
 * [Requirements](requirements)
-* [User Manual](user-manual)
-
 
 ### Sprint Planning & Deliveries
 Our project will be split into three sprints. Here you can see what we achieved in each one of them 
