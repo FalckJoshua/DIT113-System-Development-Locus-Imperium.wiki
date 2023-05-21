@@ -2,7 +2,6 @@
 
 - [Group Information](Team-Contract-&-Information)
 - [Requirements](requirements)
-- [User Manual](user-manual)
 
 ##### Sprint Deliveries
 
