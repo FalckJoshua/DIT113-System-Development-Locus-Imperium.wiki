@@ -26,5 +26,13 @@ Any issue that was not crucial to complete and would have taken to much time, ha
 
 ## Learning outcomes
 
+1. **Importance of Code Reviewing**
+
+   - Knowing that someone else will review your code before merging forces you to follow good coding principles and having well thought out comments. As the system has grown larger we can appriecate that each detail was well crafted which eases the process of reusing or going back to old code.
+
+2. **Solving Merge Conflicts**
+
+   - Many people working on the same system will inevitably lead to merge conflicts. Having experienced this first hand in the project and solving them has given us wisdom how to better tackle this in the future. Being aspiring Software Engineers this will most definitely be a handy tool to have in the toolkit.
+
 ## Video demo
-[Sprint 3 demo](https://http.cat/404)
+[Sprint 3 demo](https://www.youtube.com/watch?v=5KdoOFKNgRQ)
