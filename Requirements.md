@@ -36,7 +36,7 @@ Note: for each user story there is also a similar srs requirement. However, the 
 
 - As a user, I want to receive an alert if the temperature is above the acceptable, so that I know I need to regulate it. #19 
 
-- As a user, I want to be able to manually increase or decrease the amount of people allowed in the room, so that I can adjust it in case of faulty detections. #21 
+- As a user, I want to be able to manually increase or decrease the amount of people allowed in the room, so that I can adjust it in case of faulty detections. #21 #66
 
 - As a user, I want to be able to change the broker IP address within the app, so that it can adapt in case the broker uses a different one. #47 
 
